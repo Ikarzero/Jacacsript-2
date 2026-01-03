@@ -44,7 +44,26 @@ switch(time){
     case 21:
     case 22:
     case 23: alert((time - 12) + " часа ночи");break;
+
+    default: alert('Такого часа дня нету')
     
 }
+
+let one = +prompt('Введите первое число')
+let two = +prompt('Введите второе число')
+let three = +prompt('Введите третее число')
+
+if(one < two && two < three || three < two && two < one ){
+    alert('Среднее число ' + two);
+}else if(two < one && one < three || three < one && one < two){
+    alert('Среднее число ' + one);
+}else if (three > two && three < one || three > one && three < two){
+    alert('Среднее число' + three);
+
+}
+
+
+
+
 
  
